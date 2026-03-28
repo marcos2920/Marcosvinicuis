@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio</title>
+    <link rel="stylesheet" href="estilo.css">
+    <style>body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f4f4;
+}
+
+header {
+    background: #333;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+section {
+    padding: 20px;
+    margin: 10px;
+    background: white;
+    border-radius: 8px;
+}
+
+h2 {
+    color: #333;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+input, textarea {
+    margin: 5px 0;
+    padding: 10px;
+}
+
+button {
+    background: #333;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #555;
+}
+
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Marcos Vinicius</h1>
+    <nav>
+        <a href="#sobre">Sobre Mim</a>
+        <a href="#formacao">Formação</a>
+        <a href="#portfolio">Portfólio</a>
+        <a href="#contato">Contato</a>
+    </nav>
+</header>
+
+<section id="sobre">
+    <h2>Sobre Mim</h2>
+    <p>Sou estudante de tecnologia e apaixonado por desenvolvimento web.</p>
+</section>
+
+<section id="formacao">
+    <h2>Formação</h2>
+    <p>Curso: Análise e Desenvolvimento de Sistemas</p>
+</section>
+
+<section id="portfolio">
+    <h2>Portfólio</h2>
+    <ul>
+        <li>Projeto 1 - Site institucional</li>
+        <li>Projeto 2 - Sistema em JavaScript</li>
+    </ul>
+</section>
+
+<section id="contato">
+    <h2>Contato</h2>
+    <form onsubmit="enviarFormulario(event)">
+        <input type="text" placeholder="Nome" required>
+        <input type="email" placeholder="Email" required>
+        <textarea placeholder="Mensagem" required></textarea>
+        <button type="submit">Enviar</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 - Marcos Vinicius</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
